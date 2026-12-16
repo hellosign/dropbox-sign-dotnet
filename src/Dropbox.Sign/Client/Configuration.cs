@@ -36,7 +36,7 @@ namespace Dropbox.Sign.Client
         /// Version of the package.
         /// </summary>
         /// <value>Version of the package.</value>
-        public const string Version = "2.6.0";
+        public const string Version = "2.7.0";
 
         /// <summary>
         /// Identifier for ISO 8601 DateTime Format
@@ -120,7 +120,7 @@ namespace Dropbox.Sign.Client
         public Configuration()
         {
             Proxy = null;
-            UserAgent = "OpenAPI-Generator/2.6.0/csharp";
+            UserAgent = "OpenAPI-Generator/2.7.0/csharp";
             BasePath = "https://api.hellosign.com/v3";
             DefaultHeaders = new ConcurrentDictionary<string, string>();
             ApiKey = new ConcurrentDictionary<string, string>();
@@ -567,7 +567,7 @@ namespace Dropbox.Sign.Client
             report += "    OS: " + System.Environment.OSVersion + "\n";
             report += "    .NET Framework Version: " + System.Environment.Version + "\n";
             report += "    Version of the API: 3.0.0\n";
-            report += "    SDK Package Version: 2.6.0\n";
+            report += "    SDK Package Version: 2.7.0\n";
 
             return report;
         }
